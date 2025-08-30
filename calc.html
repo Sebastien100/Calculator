@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Calculator</title>
+    <style>
+    
+    </style>
+</head>
+<body>
+    <link rel="stylesheet" type="text/css" href="calculator.css">
+    <div class="calculator">
+        <input type="text" id="display" readonly>
+        <table>
+            <tr>
+                <td><button class="btn" onclick="appendToDisplay('7')">7</button></td>
+                <td><button class="btn" onclick="appendToDisplay('8')">8</button></td>
+                <td><button class="btn" onclick="appendToDisplay('9')">9</button></td>
+                <td><button class="btn" onclick="clearDisplay()">C</button></td>
+            </tr>
+            <tr>
+                <td><button class="btn" onclick="appendToDisplay('4')">4</button></td>
+                <td><button class="btn" onclick="appendToDisplay('5')">5</button></td>
+                <td><button class="btn" onclick="appendToDisplay('6')">6</button></td>
+                <td><button class="btn" onclick="appendToDisplay('+')">+</button></td>
+            </tr>
+            <tr>
+                <td><button class="btn" onclick="appendToDisplay('1')">1</button></td>
+                <td><button class="btn" onclick="appendToDisplay('2')">2</button></td>
+                <td><button class="btn" onclick="appendToDisplay('3')">3</button></td>
+                <td><button class="btn" onclick="appendToDisplay('-')">-</button></td>
+            </tr>
+            <tr>
+                <td><button class="btn" onclick="appendToDisplay('0')">0</button></td>
+                <td><button class="btn" onclick="appendToDisplay('.')">.</button></td>
+                <td><button class="btn" onclick="calculate()">=</button></td>
+                <td><button class="btn" onclick="appendToDisplay('*')">*</button></td>
+            </tr>
+            <!-- ... (previous buttons) ... -->
+            <tr>
+            <button onclick="appendToDisplay('Math.sin(')">sin</button>
+            <button onclick="appendToDisplay('Math.cos(')">cos</button>
+            <button onclick="appendToDisplay('Math.tan(')">tan</button>
+            <button onclick="appendToDisplay('Math.sqrt(')">√</button>
+            </tr>
+            <tr>
+                <td colspan="4"><button class="btn" onclick="appendToDisplay('/')">/</button></td>
+            </tr>
+        </table>
+    </div>
+    <footer>
+        <p><center>Sebastien Samedy</center></p>
+        <p><center>Z23688506</center></p>
+    </footer>
+    <script src="calculator.js"></script>
+
+</body>
+</html>
